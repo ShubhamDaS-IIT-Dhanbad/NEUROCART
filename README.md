@@ -119,6 +119,8 @@ Explore NeuroCart’s features through these interactive demos. Click the thumbn
 
 ## Impact
 NeuroCart’s fusion of DL (LLM summarization), ML (XGBoost classification), and NLP (RAG and TF-IDF) creates a powerful tool for simplifying product selection. It reduces decision fatigue for customers, enhances satisfaction through objective insights, and provides a scalable solution to refine search optimization using customer reviews.
-#   N E U R O C A R T  
- #   N E U R O C A R T  
+#   N E U R O C A R T 
+ 
+ #   N E U R O C A R T 
+ 
  
